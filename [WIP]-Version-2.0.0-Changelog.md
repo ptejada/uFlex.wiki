@@ -11,5 +11,5 @@ Version 2.0.0 Changes from version 1.0.X
 - `report()` is now `debug()`
 - `hasError()` no longer is isolated by section
 
-### Hash
+### `Hash`
 - Replaced by the new `UpgradeAuthenticator` service
